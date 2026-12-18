@@ -3,59 +3,59 @@
   "run": "20261218_1500",
   "run_time_utc": "2026-12-18T15:00:00Z",
   "forecast_hours": 48,
-  "published_at": "2026-12-18T19:19:38Z",
+  "published_at": "2026-12-18T20:29:18Z",
   "files": [
     {
       "path": "gif/ICON_CLOUD_ICON_D2_20261218_1500.gif",
-      "size_bytes": 13726099
+      "size_bytes": 8489345
     },
     {
       "path": "gif/ICON_PRECIP_CUM_ICON_D2_20261218_1500.gif",
-      "size_bytes": 8844612
+      "size_bytes": 6357587
     },
     {
       "path": "gif/ICON_RH2M_ICON_D2_20261218_1500.gif",
-      "size_bytes": 9593539
+      "size_bytes": 5717024
     },
     {
       "path": "gif/ICON_SNOW_CON_ICON_D2_20261218_1500.gif",
-      "size_bytes": 6478162
+      "size_bytes": 5442660
     },
     {
       "path": "gif/ICON_SNOW_COVER_ICON_D2_20261218_1500.gif",
-      "size_bytes": 8951346
+      "size_bytes": 7449805
     },
     {
       "path": "gif/ICON_SNOW_DENSITY_ICON_D2_20261218_1500.gif",
-      "size_bytes": 11392962
+      "size_bytes": 9578203
     },
     {
       "path": "gif/ICON_SNOW_DEPTH_ICON_D2_20261218_1500.gif",
-      "size_bytes": 10413763
+      "size_bytes": 7631077
     },
     {
       "path": "gif/ICON_SNOW_GSP_ICON_D2_20261218_1500.gif",
-      "size_bytes": 8323321
+      "size_bytes": 6802854
     },
     {
       "path": "gif/ICON_SNOW_LIMIT_ICON_D2_20261218_1500.gif",
-      "size_bytes": 7131783
+      "size_bytes": 4966307
     },
     {
       "path": "gif/ICON_SNOW_WATER_EQ_ICON_D2_20261218_1500.gif",
-      "size_bytes": 10107335
+      "size_bytes": 7499642
     },
     {
       "path": "gif/ICON_T2M_ICON_D2_20261218_1500.gif",
-      "size_bytes": 7084359
+      "size_bytes": 4749117
     },
     {
       "path": "gif/ICON_TD2M_ICON_D2_20261218_1500.gif",
-      "size_bytes": 7861113
+      "size_bytes": 5241941
     },
     {
       "path": "gif/ICON_WIND_ICON_D2_20261218_1500.gif",
-      "size_bytes": 9142544
+      "size_bytes": 5656558
     }
   ]
 }
