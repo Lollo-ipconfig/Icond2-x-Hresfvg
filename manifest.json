@@ -1,61 +1,61 @@
 {
   "model": "ICON-D2",
-  "run": "20261219_0300",
-  "run_time_utc": "2026-12-19T03:00:00Z",
+  "run": "20261219_0600",
+  "run_time_utc": "2026-12-19T06:00:00Z",
   "forecast_hours": 48,
-  "published_at": "2026-12-19T07:58:25Z",
+  "published_at": "2026-12-19T12:08:56Z",
   "files": [
     {
-      "path": "gif/ICON_CLOUD_ICON_D2_20261219_0300.gif",
-      "size_bytes": 8534410
+      "path": "gif/ICON_CLOUD_ICON_D2_20261219_0600.gif",
+      "size_bytes": 8695845
     },
     {
-      "path": "gif/ICON_PRECIP_CUM_ICON_D2_20261219_0300.gif",
-      "size_bytes": 6125297
+      "path": "gif/ICON_PRECIP_CUM_ICON_D2_20261219_0600.gif",
+      "size_bytes": 6256578
     },
     {
-      "path": "gif/ICON_RH2M_ICON_D2_20261219_0300.gif",
-      "size_bytes": 5877004
+      "path": "gif/ICON_RH2M_ICON_D2_20261219_0600.gif",
+      "size_bytes": 5841496
     },
     {
-      "path": "gif/ICON_SNOW_CON_ICON_D2_20261219_0300.gif",
-      "size_bytes": 5901893
+      "path": "gif/ICON_SNOW_CON_ICON_D2_20261219_0600.gif",
+      "size_bytes": 5635692
     },
     {
-      "path": "gif/ICON_SNOW_COVER_ICON_D2_20261219_0300.gif",
-      "size_bytes": 7401613
+      "path": "gif/ICON_SNOW_COVER_ICON_D2_20261219_0600.gif",
+      "size_bytes": 7399627
     },
     {
-      "path": "gif/ICON_SNOW_DENSITY_ICON_D2_20261219_0300.gif",
-      "size_bytes": 9672783
+      "path": "gif/ICON_SNOW_DENSITY_ICON_D2_20261219_0600.gif",
+      "size_bytes": 9668739
     },
     {
-      "path": "gif/ICON_SNOW_DEPTH_ICON_D2_20261219_0300.gif",
-      "size_bytes": 7606521
+      "path": "gif/ICON_SNOW_DEPTH_ICON_D2_20261219_0600.gif",
+      "size_bytes": 7665247
     },
     {
-      "path": "gif/ICON_SNOW_GSP_ICON_D2_20261219_0300.gif",
-      "size_bytes": 6648718
+      "path": "gif/ICON_SNOW_GSP_ICON_D2_20261219_0600.gif",
+      "size_bytes": 6921669
     },
     {
-      "path": "gif/ICON_SNOW_LIMIT_ICON_D2_20261219_0300.gif",
-      "size_bytes": 4838718
+      "path": "gif/ICON_SNOW_LIMIT_ICON_D2_20261219_0600.gif",
+      "size_bytes": 4914389
     },
     {
-      "path": "gif/ICON_SNOW_WATER_EQ_ICON_D2_20261219_0300.gif",
-      "size_bytes": 7511795
+      "path": "gif/ICON_SNOW_WATER_EQ_ICON_D2_20261219_0600.gif",
+      "size_bytes": 7471449
     },
     {
-      "path": "gif/ICON_T2M_ICON_D2_20261219_0300.gif",
-      "size_bytes": 4696191
+      "path": "gif/ICON_T2M_ICON_D2_20261219_0600.gif",
+      "size_bytes": 4655036
     },
     {
-      "path": "gif/ICON_TD2M_ICON_D2_20261219_0300.gif",
-      "size_bytes": 5235497
+      "path": "gif/ICON_TD2M_ICON_D2_20261219_0600.gif",
+      "size_bytes": 5228036
     },
     {
-      "path": "gif/ICON_WIND_ICON_D2_20261219_0300.gif",
-      "size_bytes": 5513977
+      "path": "gif/ICON_WIND_ICON_D2_20261219_0600.gif",
+      "size_bytes": 5442112
     }
   ]
 }
